@@ -229,19 +229,6 @@
   </footer>
 
   <script>
-      function createSnowflake() {
-        const f = document.createElement("div");
-        f.className = "snowflake";
-        f.style.left = Math.random() * 100 + "vw";
-        const size = 3 + Math.random() * 4;
-        f.style.width = size + "px";
-        f.style.height = size + "px";
-        f.style.animationDuration = 4 + Math.random() * 6 + "s";
-        f.style.opacity = 0.7 + Math.random() * 0.3;
-        document.body.appendChild(f);
-      setTimeout(() => f.remove(), 10000);
-    }
-    setInterval(createSnowflake, 120);
     document.addEventListener('DOMContentLoaded', function () {
       const TIMEOUT = 2000;
       document.querySelectorAll('.previews .block iframe').forEach(iframe => {
@@ -279,6 +266,19 @@
         thumb.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(ytId) + '/hqdefault.jpg?__ts=' + Date.now();
       });
     });
+    function createSnowflake() {
+        const f = document.createElement("div");
+        f.className = "snowflake";
+        f.style.left = Math.random() * 100 + "vw";
+        const size = 3 + Math.random() * 4;
+        f.style.width = size + "px";
+        f.style.height = size + "px";
+        f.style.animationDuration = 4 + Math.random() * 6 + "s";
+        f.style.opacity = 0.7 + Math.random() * 0.3;
+        document.body.appendChild(f);
+      setTimeout(() => f.remove(), 10000);
+    }
+    setInterval(createSnowflake, 120);
   </script>
 
 </body>
